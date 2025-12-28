@@ -1,0 +1,188 @@
+[2025-10-05 17:17:30] [INFO ] TC01_RegisterTest - beforeSuite - Init Extent Report
+[2025-10-05 17:17:31] [INFO ] TestListener - onStart
+[2025-10-05 17:17:33] [INFO ] TestListener - onTestStart
+[2025-10-05 17:17:37] [INFO ] TC01_RegisterTest - Step 1: Click link 'Đăng Ký'
+[2025-10-05 17:17:37] [INFO ] TopBarNavigation - navigateRegisterPage
+[2025-10-05 17:17:37] [INFO ] TopBarNavigation - click: By.xpath: //h3[text()='Đăng Ký'] in 10s
+[2025-10-05 17:17:37] [INFO ] TopBarNavigation - waitForElementToBeClickable: By.xpath: //h3[text()='Đăng Ký'] in 10s
+[2025-10-05 17:18:12] [INFO ] TC01_RegisterTest - Step 2: Enter account
+[2025-10-05 17:18:12] [INFO ] RegisterPage - enterAccount: 703356bc-3171-4efd-bf57-87910636065b
+[2025-10-05 17:18:12] [INFO ] RegisterPage - sendKeys: By.id: taiKhoan with 703356bc-3171-4efd-bf57-87910636065b in 10s
+[2025-10-05 17:18:12] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: taiKhoan in 10s
+[2025-10-05 17:18:12] [INFO ] TC01_RegisterTest - Step 3: Enter password
+[2025-10-05 17:18:12] [INFO ] RegisterPage - enterPassword: Test123456@
+[2025-10-05 17:18:12] [INFO ] RegisterPage - sendKeys: By.id: matKhau with Test123456@ in 10s
+[2025-10-05 17:18:12] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: matKhau in 10s
+[2025-10-05 17:18:12] [INFO ] TC01_RegisterTest - Step 4: Enter confirm password
+[2025-10-05 17:18:12] [INFO ] RegisterPage - enterConfirmPassword: Test123456@
+[2025-10-05 17:18:12] [INFO ] RegisterPage - sendKeys: By.id: confirmPassWord with Test123456@ in 10s
+[2025-10-05 17:18:12] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: confirmPassWord in 10s
+[2025-10-05 17:18:12] [INFO ] TC01_RegisterTest - Step 5: Enter name
+[2025-10-05 17:18:12] [INFO ] RegisterPage - enterName: John A
+[2025-10-05 17:18:12] [INFO ] RegisterPage - sendKeys: By.id: hoTen with John A in 10s
+[2025-10-05 17:18:12] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: hoTen in 10s
+[2025-10-05 17:18:12] [INFO ] TC01_RegisterTest - Step 6: Enter email
+[2025-10-05 17:18:12] [INFO ] RegisterPage - enterEmail: 703356bc-3171-4efd-bf57-87910636065b@example.com
+[2025-10-05 17:18:12] [INFO ] RegisterPage - sendKeys: By.id: email with 703356bc-3171-4efd-bf57-87910636065b@example.com in 10s
+[2025-10-05 17:18:12] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: email in 10s
+[2025-10-05 17:18:13] [INFO ] TC01_RegisterTest - Step 7: Click register button
+[2025-10-05 17:18:13] [INFO ] RegisterPage - clickRegister
+[2025-10-05 17:18:13] [INFO ] RegisterPage - click: By.xpath: //button[.='Đăng ký'] in 10s
+[2025-10-05 17:18:13] [INFO ] RegisterPage - waitForElementToBeClickable: By.xpath: //button[.='Đăng ký'] in 10s
+[2025-10-05 17:18:13] [INFO ] TC01_RegisterTest - Step 8: Verify user register successfully
+[2025-10-05 17:18:13] [INFO ] TC01_RegisterTest - VP1: 'Đăng ký thành công' message display
+[2025-10-05 17:18:13] [INFO ] RegisterPage - getRegisterMessage
+[2025-10-05 17:18:13] [INFO ] RegisterPage - getText: By.id: swal2-title in 10s
+[2025-10-05 17:18:13] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:18:14] [INFO ] RegisterPage - waitRegisterMessageDisappear
+[2025-10-05 17:18:14] [INFO ] RegisterPage - waitForInvisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:18:15] [INFO ] TC01_RegisterTest - VP2: Check register page still displays
+[2025-10-05 17:18:15] [INFO ] TC01_RegisterTest - VP3: Check new account logins successfully
+[2025-10-05 17:18:15] [INFO ] TC01_RegisterTest - Click on Login button
+[2025-10-05 17:18:15] [INFO ] TopBarNavigation - navigateLoginPage
+[2025-10-05 17:18:15] [INFO ] TopBarNavigation - click: By.xpath: //h3[text()='Đăng Nhập']/parent::a in 10s
+[2025-10-05 17:18:15] [INFO ] TopBarNavigation - waitForElementToBeClickable: By.xpath: //h3[text()='Đăng Nhập']/parent::a in 10s
+[2025-10-05 17:18:15] [INFO ] TC01_RegisterTest - Enter account to login
+[2025-10-05 17:18:15] [INFO ] LoginPage - enterAccount: 703356bc-3171-4efd-bf57-87910636065b
+[2025-10-05 17:18:15] [INFO ] LoginPage - sendKeys: By.id: taiKhoan with 703356bc-3171-4efd-bf57-87910636065b in 10s
+[2025-10-05 17:18:15] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: taiKhoan in 10s
+[2025-10-05 17:18:16] [INFO ] TC01_RegisterTest - Enter password to login
+[2025-10-05 17:18:16] [INFO ] LoginPage - enterPassword: Test123456@
+[2025-10-05 17:18:16] [INFO ] LoginPage - sendKeys: By.id: matKhau with Test123456@ in 10s
+[2025-10-05 17:18:16] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: matKhau in 10s
+[2025-10-05 17:18:16] [INFO ] TC01_RegisterTest - Click Login
+[2025-10-05 17:18:16] [INFO ] LoginPage - clickLogin
+[2025-10-05 17:18:16] [INFO ] LoginPage - click: By.xpath: //button[.='Đăng nhập'] in 10s
+[2025-10-05 17:18:16] [INFO ] LoginPage - waitForElementToBeClickable: By.xpath: //button[.='Đăng nhập'] in 10s
+[2025-10-05 17:18:16] [INFO ] TC01_RegisterTest - VP3.1: 'Đăng nhập thành công' message displays
+[2025-10-05 17:18:16] [INFO ] LoginPage - getLoginMsg
+[2025-10-05 17:18:16] [INFO ] LoginPage - getText: By.id: swal2-title in 10s
+[2025-10-05 17:18:16] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:18:16] [INFO ] TestListener - onTestSuccess: testRegister - PASSED
+[2025-10-05 17:18:17] [INFO ] TestListener - onFinish
+[2025-10-05 17:26:33] [INFO ] TC01_RegisterTest - beforeSuite - Init Extent Report
+[2025-10-05 17:26:33] [INFO ] TestListener - onStart
+[2025-10-05 17:26:35] [INFO ] TestListener - onTestStart
+[2025-10-05 17:27:17] [INFO ] TC01_RegisterTest - Step 1: Click link 'Đăng Ký'
+[2025-10-05 17:27:17] [INFO ] TopBarNavigation - navigateRegisterPage
+[2025-10-05 17:27:17] [INFO ] TopBarNavigation - click: By.xpath: //h3[text()='Đăng Ký'] in 10s
+[2025-10-05 17:27:17] [INFO ] TopBarNavigation - waitForElementToBeClickable: By.xpath: //h3[text()='Đăng Ký'] in 10s
+[2025-10-05 17:27:18] [INFO ] TC01_RegisterTest - Step 2: Enter account
+[2025-10-05 17:27:18] [INFO ] RegisterPage - enterAccount: e3cf4334-8d0b-4a81-828e-88d80605674d
+[2025-10-05 17:27:18] [INFO ] RegisterPage - sendKeys: By.id: taiKhoan with e3cf4334-8d0b-4a81-828e-88d80605674d in 10s
+[2025-10-05 17:27:18] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: taiKhoan in 10s
+[2025-10-05 17:27:18] [INFO ] TC01_RegisterTest - Step 3: Enter password
+[2025-10-05 17:27:18] [INFO ] RegisterPage - enterPassword: Test123456@
+[2025-10-05 17:27:18] [INFO ] RegisterPage - sendKeys: By.id: matKhau with Test123456@ in 10s
+[2025-10-05 17:27:18] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: matKhau in 10s
+[2025-10-05 17:27:18] [INFO ] TC01_RegisterTest - Step 4: Enter confirm password
+[2025-10-05 17:27:18] [INFO ] RegisterPage - enterConfirmPassword: Test123456@
+[2025-10-05 17:27:18] [INFO ] RegisterPage - sendKeys: By.id: confirmPassWord with Test123456@ in 10s
+[2025-10-05 17:27:18] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: confirmPassWord in 10s
+[2025-10-05 17:27:18] [INFO ] TC01_RegisterTest - Step 5: Enter name
+[2025-10-05 17:27:18] [INFO ] RegisterPage - enterName: John A
+[2025-10-05 17:27:18] [INFO ] RegisterPage - sendKeys: By.id: hoTen with John A in 10s
+[2025-10-05 17:27:18] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: hoTen in 10s
+[2025-10-05 17:27:19] [INFO ] TC01_RegisterTest - Step 6: Enter email
+[2025-10-05 17:27:19] [INFO ] RegisterPage - enterEmail: e3cf4334-8d0b-4a81-828e-88d80605674d@example.com
+[2025-10-05 17:27:19] [INFO ] RegisterPage - sendKeys: By.id: email with e3cf4334-8d0b-4a81-828e-88d80605674d@example.com in 10s
+[2025-10-05 17:27:19] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: email in 10s
+[2025-10-05 17:27:19] [INFO ] TC01_RegisterTest - Step 7: Click register button
+[2025-10-05 17:27:19] [INFO ] RegisterPage - clickRegister
+[2025-10-05 17:27:19] [INFO ] RegisterPage - click: By.xpath: //button[.='Đăng ký'] in 10s
+[2025-10-05 17:27:19] [INFO ] RegisterPage - waitForElementToBeClickable: By.xpath: //button[.='Đăng ký'] in 10s
+[2025-10-05 17:27:19] [INFO ] TC01_RegisterTest - Step 8: Verify user register successfully
+[2025-10-05 17:27:19] [INFO ] TC01_RegisterTest - VP1: 'Đăng ký thành công' message display
+[2025-10-05 17:27:19] [INFO ] RegisterPage - getRegisterMessage
+[2025-10-05 17:27:19] [INFO ] RegisterPage - getText: By.id: swal2-title in 10s
+[2025-10-05 17:27:19] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:27:20] [INFO ] RegisterPage - waitRegisterMessageDisappear
+[2025-10-05 17:27:20] [INFO ] RegisterPage - waitForInvisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - VP2: Check register page still displays
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - VP3: Check new account logins successfully
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - Click on Login button
+[2025-10-05 17:27:22] [INFO ] TopBarNavigation - navigateLoginPage
+[2025-10-05 17:27:22] [INFO ] TopBarNavigation - click: By.xpath: //h3[text()='Đăng Nhập']/parent::a in 10s
+[2025-10-05 17:27:22] [INFO ] TopBarNavigation - waitForElementToBeClickable: By.xpath: //h3[text()='Đăng Nhập']/parent::a in 10s
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - Enter account to login
+[2025-10-05 17:27:22] [INFO ] LoginPage - enterAccount: e3cf4334-8d0b-4a81-828e-88d80605674d
+[2025-10-05 17:27:22] [INFO ] LoginPage - sendKeys: By.id: taiKhoan with e3cf4334-8d0b-4a81-828e-88d80605674d in 10s
+[2025-10-05 17:27:22] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: taiKhoan in 10s
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - Enter password to login
+[2025-10-05 17:27:22] [INFO ] LoginPage - enterPassword: Test123456@
+[2025-10-05 17:27:22] [INFO ] LoginPage - sendKeys: By.id: matKhau with Test123456@ in 10s
+[2025-10-05 17:27:22] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: matKhau in 10s
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - Click Login
+[2025-10-05 17:27:22] [INFO ] LoginPage - clickLogin
+[2025-10-05 17:27:22] [INFO ] LoginPage - click: By.xpath: //button[.='Đăng nhập'] in 10s
+[2025-10-05 17:27:22] [INFO ] LoginPage - waitForElementToBeClickable: By.xpath: //button[.='Đăng nhập'] in 10s
+[2025-10-05 17:27:22] [INFO ] TC01_RegisterTest - VP3.1: 'Đăng nhập thành công' message displays
+[2025-10-05 17:27:22] [INFO ] LoginPage - getLoginMsg
+[2025-10-05 17:27:22] [INFO ] LoginPage - getText: By.id: swal2-title in 10s
+[2025-10-05 17:27:22] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:27:23] [INFO ] TestListener - onTestSuccess: testRegister - PASSED
+[2025-10-05 17:27:23] [INFO ] TC01_RegisterTest - Test completed
+[2025-10-05 17:27:24] [INFO ] TestListener - onFinish
+[2025-10-05 17:43:55] [INFO ] TC01_RegisterTest - beforeSuite - Init Extent Report
+[2025-10-05 17:43:56] [INFO ] TestListener - onStart
+[2025-10-05 17:43:58] [INFO ] TestListener - onTestStart
+[2025-10-05 17:44:50] [INFO ] TC01_RegisterTest - Step 1: Click link 'Đăng Ký'
+[2025-10-05 17:44:50] [INFO ] TopBarNavigation - navigateRegisterPage
+[2025-10-05 17:44:50] [INFO ] TopBarNavigation - click: By.xpath: //h3[text()='Đăng Ký'] in 10s
+[2025-10-05 17:44:50] [INFO ] TopBarNavigation - waitForElementToBeClickable: By.xpath: //h3[text()='Đăng Ký'] in 10s
+[2025-10-05 17:44:50] [INFO ] TC01_RegisterTest - Step 2: Enter account
+[2025-10-05 17:44:50] [INFO ] RegisterPage - enterAccount: 829bfe27-02cd-495a-b43b-4485657a9b1e
+[2025-10-05 17:44:50] [INFO ] RegisterPage - sendKeys: By.id: taiKhoan with 829bfe27-02cd-495a-b43b-4485657a9b1e in 10s
+[2025-10-05 17:44:50] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: taiKhoan in 10s
+[2025-10-05 17:44:50] [INFO ] TC01_RegisterTest - Step 3: Enter password
+[2025-10-05 17:44:50] [INFO ] RegisterPage - enterPassword: Test123456@
+[2025-10-05 17:44:50] [INFO ] RegisterPage - sendKeys: By.id: matKhau with Test123456@ in 10s
+[2025-10-05 17:44:50] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: matKhau in 10s
+[2025-10-05 17:44:51] [INFO ] TC01_RegisterTest - Step 4: Enter confirm password
+[2025-10-05 17:44:51] [INFO ] RegisterPage - enterConfirmPassword: Test123456@
+[2025-10-05 17:44:51] [INFO ] RegisterPage - sendKeys: By.id: confirmPassWord with Test123456@ in 10s
+[2025-10-05 17:44:51] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: confirmPassWord in 10s
+[2025-10-05 17:44:51] [INFO ] TC01_RegisterTest - Step 5: Enter name
+[2025-10-05 17:44:51] [INFO ] RegisterPage - enterName: John A
+[2025-10-05 17:44:51] [INFO ] RegisterPage - sendKeys: By.id: hoTen with John A in 10s
+[2025-10-05 17:44:51] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: hoTen in 10s
+[2025-10-05 17:44:51] [INFO ] TC01_RegisterTest - Step 6: Enter email
+[2025-10-05 17:44:51] [INFO ] RegisterPage - enterEmail: 829bfe27-02cd-495a-b43b-4485657a9b1e@example.com
+[2025-10-05 17:44:51] [INFO ] RegisterPage - sendKeys: By.id: email with 829bfe27-02cd-495a-b43b-4485657a9b1e@example.com in 10s
+[2025-10-05 17:44:51] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: email in 10s
+[2025-10-05 17:44:51] [INFO ] TC01_RegisterTest - Step 7: Click register button
+[2025-10-05 17:44:51] [INFO ] RegisterPage - clickRegister
+[2025-10-05 17:44:51] [INFO ] RegisterPage - click: By.xpath: //button[.='Đăng ký'] in 10s
+[2025-10-05 17:44:51] [INFO ] RegisterPage - waitForElementToBeClickable: By.xpath: //button[.='Đăng ký'] in 10s
+[2025-10-05 17:44:51] [INFO ] TC01_RegisterTest - Step 8: Verify user register successfully
+[2025-10-05 17:44:51] [INFO ] TC01_RegisterTest - VP1: 'Đăng ký thành công' message display
+[2025-10-05 17:44:51] [INFO ] RegisterPage - getRegisterMessage
+[2025-10-05 17:44:51] [INFO ] RegisterPage - getText: By.id: swal2-title in 10s
+[2025-10-05 17:44:51] [INFO ] RegisterPage - waitForVisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:44:52] [INFO ] RegisterPage - waitRegisterMessageDisappear
+[2025-10-05 17:44:52] [INFO ] RegisterPage - waitForInvisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - VP2: Check register page still displays
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - VP3: Check new account logins successfully
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - Click on Login button
+[2025-10-05 17:44:54] [INFO ] TopBarNavigation - navigateLoginPage
+[2025-10-05 17:44:54] [INFO ] TopBarNavigation - click: By.xpath: //h3[text()='Đăng Nhập']/parent::a in 10s
+[2025-10-05 17:44:54] [INFO ] TopBarNavigation - waitForElementToBeClickable: By.xpath: //h3[text()='Đăng Nhập']/parent::a in 10s
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - Enter account to login
+[2025-10-05 17:44:54] [INFO ] LoginPage - enterAccount: 829bfe27-02cd-495a-b43b-4485657a9b1e
+[2025-10-05 17:44:54] [INFO ] LoginPage - sendKeys: By.id: taiKhoan with 829bfe27-02cd-495a-b43b-4485657a9b1e in 10s
+[2025-10-05 17:44:54] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: taiKhoan in 10s
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - Enter password to login
+[2025-10-05 17:44:54] [INFO ] LoginPage - enterPassword: Test123456@
+[2025-10-05 17:44:54] [INFO ] LoginPage - sendKeys: By.id: matKhau with Test123456@ in 10s
+[2025-10-05 17:44:54] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: matKhau in 10s
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - Click Login
+[2025-10-05 17:44:54] [INFO ] LoginPage - clickLogin
+[2025-10-05 17:44:54] [INFO ] LoginPage - click: By.xpath: //button[.='Đăng nhập'] in 10s
+[2025-10-05 17:44:54] [INFO ] LoginPage - waitForElementToBeClickable: By.xpath: //button[.='Đăng nhập'] in 10s
+[2025-10-05 17:44:54] [INFO ] TC01_RegisterTest - VP3.1: 'Đăng nhập thành công' message displays
+[2025-10-05 17:44:54] [INFO ] LoginPage - getLoginMsg
+[2025-10-05 17:44:54] [INFO ] LoginPage - getText: By.id: swal2-title in 10s
+[2025-10-05 17:44:54] [INFO ] LoginPage - waitForVisibilityOfElementLocated: By.id: swal2-title in 10s
+[2025-10-05 17:44:55] [INFO ] TestListener - onTestSuccess: testRegister - PASSED
+[2025-10-05 17:44:55] [INFO ] TC01_RegisterTest - Test completed
+[2025-10-05 17:44:55] [INFO ] TestListener - onFinish
